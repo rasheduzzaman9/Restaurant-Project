@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@theme {
+  --font-fm: "Inter", 'sans-serif';
+  --radius-card: 3rem;
+  /* --breakpoint-*: initial;
+  --breakpoint-sm: 576px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 992px; */
+}
+
+
+
+/* --font-fm: "Inter", sans-serif;
+--radius-card: 3rem; */
+
+/* @layer utilities{
+  .container{
+    @apply max-w-[1180px] mx-auto;
+  }
+} */
+
+@layer components{
+  .container{
+    width: 1180px;
+    margin: 0 auto;
+  }
+
+  .btn{
+    padding: 15px 40px;
+    background-color: #fff;
+    border-radius: 50px;
+    color: black;
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+  }
+  
+
+  .btn-1{
+    padding: 30px 65px;
+    background-color: black;
+    border-radius: 50px;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+  }
+ 
+
+ .fa-star{
+  color: #FF9901;
+ }
+ 
+ .fa-quote-left{
+  color: #fff;
+  font-size: 36px;
+ }
+
+ .icon{
+  font-size: 24px;
+  color: white;
+ }
+
+}
+
+@layer base{
+  h2{
+    font-size: 50px;
+    color:#fff;
+    font-weight: 700;
+    font-family: "Inter", sans-serif;
+  }
+
+  h3{
+    font-size: 24px;
+    font-weight: 700;
+    color: #fff;
+    font-family: "Inter", sans-serif;
+  }
+
+  h4{
+    font-size: 58px;
+    font-weight: 700;
+    color: #fff;
+    font-family: "Inter", sans-serif;
+  }
+
+  h5{
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+    font-family: "Inter", sans-serif;
+  }
+
+  p{
+    font-size: 20px;
+    color: #fff;
+    line-height: 30px;
+    font-family: "Inter", sans-serif;
+  }
+
+  input{
+    padding: 30px 150px;
+    background-color: #fff;
+    border-radius: 50px;
+    border: 3px solid black;
+    color: black;
+    font: size 24px;
+    font-family: "Inter", sans-serif;
+  } 
+
+}
